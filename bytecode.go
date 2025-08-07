@@ -4,6 +4,7 @@ import (
 	//    bytecode "github.com/jasonhightower/bytecode"
 	"fmt"
 
+	"github.com/jasonhightower/bytecode"
 	"github.com/jasonhightower/jcr"
 )
 
@@ -66,7 +67,7 @@ func (cp *ConstantPoolBuilder) find(cType jcr.ConstantType, matchFunc func(any, 
     return jcr.CpIndex(0)
 }
 
-func BuildClass(name string) *jcr.Class {
+func BClass(name string) *jcr.Class {
 
     class := jcr.Class{Major: 64, Minor: 0}
     class.Flags = jcr.FLAG_PUBLIC
@@ -79,7 +80,32 @@ func BuildClass(name string) *jcr.Class {
     classNameIndex := cpBuilder.AddUtf8(name)
     class.ThisIndex = cpBuilder.AddClass(classNameIndex)
 
+    mainMethod := jcr.Method{
+        Flags: jcr.FLAG_PUBLIC | jcr.FLAG_STATIC,
+        NameIndex: cpBuilder.AddUtf8("main"),
+        DescriptorIndex: cpBuilder.AddUtf8("([Ljava/lang/String;)V"),
+    }
 
+    instrs := []bytecode.Instr{
+        bytecode.Instr{
+            Opcode: bytecode.Pop,
+            Operands: []byte{},
+        },
+    }
+
+    mainCodeAttr := jcr.Code{
+        MaxStack: 2,
+        MaxLocals: 1,
+        ByteCode: bytecode.Write(instrs),
+    }
+
+    mainMethod.Attributes = append(class.Attributes, jcr.Attribute{
+        NameIndex: cpBuilder.AddUtf8("Code"),
+        Info: jcr.WriteCodeBytes(&mainCodeAttr),
+    })
+
+    // this should be a function on class
+    class.Methods = append(class.Methods, mainMethod)
 
     class.ConstantPool = cpBuilder.cp
 

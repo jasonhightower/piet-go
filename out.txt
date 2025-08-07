@@ -1,0 +1,112 @@
+Tetrispsh - 4
+dup - 4
+add - 4
+dup - 4
+add - 4
+dup - 4
+dup - 4
+dup - 4
+swi - 1
+ptr - 1
+psh - 4
+mul - 4
+add - 4
+psh - 4
+add - 4
+dup - 4
+out - 4
+swi - 1
+ptr - 1
+add - 4
+dup - 4
+dup - 4
+psh - 4
+greater - 4
+add - 4
+out - 4
+swi - 1
+ptr - 1
+add - 4
+dup - 4
+out - 4
+dup - 4
+psh - 4
+greater - 4
+dup - 4
+ptr - 4
+dup - 4
+add - 4
+sub - 4
+dup - 4
+out - 4
+dup - 4
+psh - 4
+greater - 4
+ptr - 4
+dup - 4
+psh - 4
+psh - 4
+div - 4
+dup - 4
+ptr - 4
+sub - 4
+psh - 4
+sub - 4
+psh - 4
+sub - 4
+swi - 1
+ptr - 1
+out - 4
+dup - 4
+psh - 4
+greater - 4
+swi - 1
+ptr - 1
+add - 4
+out - 4
+swi - 1
+ptr - 1
+swi - 1
+ptr - 1
+swi - 1
+ptr - 1
+swi - 1
+ptr - 1
+swi - 1
+ptr - 1
+exit - 0
+Adding new Classref
+Adding new Classref
+.class public TestClass
+.super java/lang/Object
+
+.method public static main : ([Ljava/lang/String;)V
+    .limit stack 2
+    .limit locals 1
+
+    pop
+.end method
+Java Class Version: 64.0
+  IsPublic: true
+  this: #4
+  super: #2
+  interfaces: 0
+  fields: 0
+  methods: 1
+    #5
+      #7
+     Code
+       code:
+pop
+  attributes: 0
+  Constant pool count: 8
+   1 | java/lang/Object
+   2 | Class[#1]
+   3 | TestClass
+   4 | Class[#3]
+   5 | main
+   6 | ([Ljava/lang/String;)V
+   7 | Code
+
+
+

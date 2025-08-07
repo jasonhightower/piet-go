@@ -1,0 +1,287 @@
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (0, 0) - Yellow"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (0, 3) - DarkYellow"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (0, 4) - LightMagenta"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (0, 5) - Black"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (0, 6) - DarkGreen"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (0, 7) - DarkBlue"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (0, 9) - DarkYellow"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (0, 10) - Black"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (0, 12) - Green"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (0, 16) - DarkRed"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (0, 17) - DarkMagenta"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (1, 0) - Black"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (1, 11) - Yellow"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (1, 14) - DarkBlue"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (1, 17) - Black"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (1, 19) - LightRed"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (2, 1) - DarkMagenta"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (2, 4) - LightCyan"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (2, 8) - Black"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (2, 12) - Cyan"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (3, 0) - DarkRed"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (3, 6) - Black"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (3, 7) - Blue"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (3, 8) - Yellow"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (3, 9) - LightYellow"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (3, 10) - Red"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (3, 12) - Black"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (3, 15) - Black"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (3, 19) - LightMagenta"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (4, 2) - LightBlue"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (4, 13) - LightCyan"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (4, 14) - Black"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (4, 15) - Blue"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (5, 2) - Yellow"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (5, 4) - Black"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (5, 5) - Magenta"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (5, 16) - LightCyan"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (5, 17) - LightGreen"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (6, 0) - DarkBlue"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (6, 8) - LightGreen"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (6, 11) - DarkYellow"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (6, 12) - DarkRed"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (6, 17) - DarkGreen"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (7, 0) - Black"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (7, 3) - Cyan"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (7, 5) - Green"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (7, 7) - Magenta"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (7, 14) - DarkCyan"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (8, 0) - Blue"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (8, 1) - DarkMagenta"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (8, 7) - Black"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (8, 10) - Black"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (8, 12) - Red"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (8, 14) - Cyan"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (8, 15) - Green"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (8, 18) - DarkBlue"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (9, 4) - LightGreen"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (9, 6) - Black"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (9, 7) - LightBlue"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (9, 11) - Black"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (9, 13) - Black"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (9, 16) - LightGreen"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (9, 19) - DarkRed"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (10, 1) - DarkCyan"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (10, 5) - LightRed"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (10, 7) - Black"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (10, 8) - LightYellow"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (10, 10) - Black"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (10, 11) - Green"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (10, 13) - Magenta"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (11, 0) - Black"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (11, 6) - Blue"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (11, 14) - Blue"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (11, 15) - Red"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (11, 16) - Blue"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (11, 17) - DarkYellow"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (12, 1) - DarkYellow"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (12, 3) - Red"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (12, 8) - Black"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (12, 10) - DarkBlue"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (13, 0) - Green"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (13, 3) - Black"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (13, 4) - LightMagenta"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (13, 5) - DarkRed"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (13, 6) - Cyan"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (13, 10) - DarkRed"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (13, 13) - LightBlue"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (13, 19) - DarkMagenta"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (14, 1) - DarkMagenta"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (14, 6) - DarkYellow"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (14, 15) - LightGreen"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (14, 16) - LightRed"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (15, 9) - LightYellow"
+time="2023-08-19T14:47:38-07:00" level=debug msg="New shape at (15, 18) - Black"
+time="2023-08-19T14:47:38-07:00" level=debug msg=Parsing
+time="2023-08-19T14:47:38-07:00" level=debug msg="(0, 0)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(2, 2) - psh - right"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(2, 2)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(3, 2) - dup - right"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(3, 2)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(5, 1) - add - right"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(5, 1)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(6, 0) - dup - right"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(6, 0)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(8, 1) - add - right"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(8, 1)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(11, 2) - dup - right"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(11, 2)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(12, 1) - dup - right"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(12, 1)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(14, 1) - dup - right"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(14, 1)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(15, 4) - psh - down"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(15, 4)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(13, 5) - mul - down"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(13, 5)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(15, 7) - add - down"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(15, 7)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(15, 9) - psh - down"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(15, 9)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(15, 13) - add - down"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(15, 13)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(14, 16) - dup - down"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(14, 16)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(14, 18) - out - down"
+Ttime="2023-08-19T14:47:38-07:00" level=debug msg="(14, 18)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(12, 19) - add - left"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(12, 19)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(8, 19) - dup - left"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(8, 19)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(7, 19) - dup - left"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(7, 19)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(5, 18) - psh - left"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(5, 18)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(4, 19) - greater - left"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(4, 19)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(2, 19) - add - left"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(2, 19)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(0, 19) - out - left"
+etime="2023-08-19T14:47:38-07:00" level=debug msg="(0, 19)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(0, 16) - add - up"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(0, 16)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(2, 15) - dup - up"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(2, 15)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(2, 13) - out - up"
+ttime="2023-08-19T14:47:38-07:00" level=debug msg="(2, 13)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(2, 11) - dup - up"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(2, 11)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(2, 10) - psh - up"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(2, 10)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(1, 8) - greater - up"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(1, 8)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(1, 6) - dup - up"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(1, 6)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(2, 5) - ptr - up"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(2, 5)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(3, 5) - dup - right"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(3, 5)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(4, 5) - add - right"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(4, 5)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(5, 5) - sub - right"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(5, 5)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(8, 4) - dup - right"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(8, 4)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(10, 3) - out - right"
+rtime="2023-08-19T14:47:38-07:00" level=debug msg="(10, 3)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(11, 4) - dup - right"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(11, 4)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(12, 5) - psh - right"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(12, 5)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(13, 6) - greater - right"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(13, 6)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(14, 9) - ptr - right"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(14, 9)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(13, 11) - dup - down"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(13, 11)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(13, 13) - psh - down"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(13, 13)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(13, 14) - psh - down"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(13, 14)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(11, 15) - div - down"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(11, 15)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(13, 17) - dup - down"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(13, 17)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(12, 18) - ptr - down"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(12, 18)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(10, 17) - sub - left"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(10, 17)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(8, 16) - psh - left"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(8, 16)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(7, 15) - sub - left"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(7, 15)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(6, 14) - psh - left"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(6, 14)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(4, 16) - sub - left"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(4, 16)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(5, 13) - out - up"
+itime="2023-08-19T14:47:38-07:00" level=debug msg="(5, 13)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(5, 10) - dup - up"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(5, 10)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(3, 8) - psh - up"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(3, 8)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(3, 7) - greater - up"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(3, 7)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(7, 7) - add - right"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(7, 7)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(9, 9) - out - right"
+stime="2023-08-19T14:47:38-07:00" level=debug msg="(9, 9)"
+time="2023-08-19T14:47:38-07:00" level=debug msg="(9, 7) - exit - down"
+psh - 4
+dup - 4
+add - 4
+dup - 4
+add - 4
+dup - 4
+dup - 4
+dup - 4
+swi - 1
+ptr - 1
+psh - 4
+mul - 4
+add - 4
+psh - 4
+add - 4
+dup - 4
+out - 4
+swi - 1
+ptr - 1
+add - 4
+dup - 4
+dup - 4
+psh - 4
+greater - 4
+add - 4
+out - 4
+swi - 1
+ptr - 1
+add - 4
+dup - 4
+out - 4
+dup - 4
+psh - 4
+greater - 4
+dup - 4
+ptr - 4
+dup - 4
+add - 4
+sub - 4
+dup - 4
+out - 4
+dup - 4
+psh - 4
+greater - 4
+ptr - 4
+dup - 4
+psh - 4
+psh - 4
+div - 4
+dup - 4
+ptr - 4
+sub - 4
+psh - 4
+sub - 4
+psh - 4
+sub - 4
+swi - 1
+ptr - 1
+out - 4
+dup - 4
+psh - 4
+greater - 4
+swi - 1
+ptr - 1
+add - 4
+out - 4
+swi - 1
+ptr - 1
+swi - 1
+ptr - 1
+swi - 1
+ptr - 1
+swi - 1
+ptr - 1
+swi - 1
+ptr - 1
+exit - 0
+

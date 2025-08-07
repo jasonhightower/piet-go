@@ -3,6 +3,8 @@ github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/jasonhightower/bytecode v0.0.0-20230827181703-d8c61652ac2a h1:ZTaPmk1+T4Fpmv7UjHvJsHkKm6+dUep6xd8JqM2oEAM=
 github.com/jasonhightower/bytecode v0.0.0-20230827181703-d8c61652ac2a/go.mod h1:phMVLU8ov+VhObUC8A7klEc0SGsIgSQKVUubzC3aKEg=
+github.com/jasonhightower/bytecode v0.0.0-20230828214946-20974d05c50b h1:kZl12kYmWcfdm6LxZStLcUSzbuCzM3vFGQhKr/StkIs=
+github.com/jasonhightower/bytecode v0.0.0-20230828214946-20974d05c50b/go.mod h1:phMVLU8ov+VhObUC8A7klEc0SGsIgSQKVUubzC3aKEg=
 github.com/jasonhightower/jcr v0.0.0-20230828064230-30af7aac252c h1:Df8xFrOOe3K3gK5n0lzBuwYtXrHtUBgsnKz/tO8mA1M=
 github.com/jasonhightower/jcr v0.0.0-20230828064230-30af7aac252c/go.mod h1:9um+paKXlz318lLtJmPpSl/SxdfZrx75YVsvcBj/0A0=
 github.com/pmezard/go-difflib v1.0.0 h1:4DBwDE0NGyQoBHbLQYPwSUPoCMWR5BEzIk/f1lZbAQM=

@@ -43,7 +43,7 @@ func main() {
     help := flag.Bool("h", false, "Print Help/Usage")
     flag.Parse()
 
-    if *help {
+    if *help == true{
         flag.Usage()
         os.Exit(0)
     }
@@ -76,7 +76,7 @@ func main() {
                 fmt.Printf("%s - %d\n", op.Op, op.Val)   
             }
 
-            class := BuildClass("TestClass")
+            class := BClass("TestClass")
             
             writer := jcr.KrakatauWriter{}
             writerp := jcr.JavapWriter{}
